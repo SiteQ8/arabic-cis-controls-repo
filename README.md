@@ -1,127 +1,119 @@
-# مستودع ضوابط الأمن السيبراني CIS باللغة العربية
-## Arabic CIS Controls Repository
+<!-- logo -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="about/logo-dark.svg">
+    <img src="about/logo.svg" height="84" alt="Arabic CIS Controls">
+  </picture>
+</p>
+<!-- /logo -->
 
-### نظرة عامة | Overview
+# ضوابط CIS بالعربية
 
-يهدف هذا المستودع إلى توفير ترجمة شاملة وتطبيق عملي لضوابط الأمن السيبراني الحرجة من مركز أمان الإنترنت (CIS) باللغة العربية، لمساعدة المؤسسات في الوطن العربي على تبني وتطبيق أفضل الممارسات في الأمن السيبراني.
+<div dir="rtl">
 
-This repository aims to provide an Arabic translation and practical implementation guide for the CIS Critical Security Controls to help organizations in the Arab world adopt and implement cybersecurity best practices.
+شرح بالعربية لضابطين من ضوابط مركز أمن الإنترنت (CIS) ولمجموعات التطبيق الثلاث، ومعه مسرد من 45 مصطلحا، لمن يطبق الضوابط في مؤسسة تعمل بالعربية.
 
-### الضوابط الـ18 لـ CIS v8.1 | CIS v8.1 Controls
+وليس في المستودع ترجمة للضوابط كلها، فالترجمة الرسمية هي [ورقة عمل ضوابط CIS بالعربية](https://www.cisecurity.org/insights/white-papers/cis-controls-v8-1-2-worksheet-arabic) التي ينشرها المركز، وقد أعدها علي العنزي بدعم منه.
 
-| رقم الضابط | اسم الضابط | Implementation Groups |
-|------------|-------------|----------------------|
-| 1 | جرد والتحكم في أصول المؤسسة | IG1, IG2, IG3 |
-| 2 | جرد والتحكم في أصول البرمجيات | IG1, IG2, IG3 |
-| 3 | حماية البيانات | IG1, IG2, IG3 |
-| 4 | التكوين الآمن لأصول وبرمجيات المؤسسة | IG1, IG2, IG3 |
-| 5 | إدارة الحسابات | IG1, IG2, IG3 |
-| 6 | إدارة التحكم في الوصول | IG1, IG2, IG3 |
-| 7 | إدارة الثغرات المستمرة | IG1, IG2, IG3 |
-| 8 | إدارة سجلات التدقيق | IG1, IG2, IG3 |
-| 9 | حماية البريد الإلكتروني ومتصفحات الويب | IG1, IG2, IG3 |
-| 10 | دفاعات البرمجيات الخبيثة | IG1, IG2, IG3 |
-| 11 | استعادة البيانات | IG1, IG2, IG3 |
-| 12 | إدارة البنية التحتية للشبكة | IG2, IG3 |
-| 13 | مراقبة ودفاع الشبكة | IG2, IG3 |
-| 14 | التوعية الأمنية والتدريب المهني | IG1, IG2, IG3 |
-| 15 | إدارة مزودي الخدمة | IG2, IG3 |
-| 16 | أمن برمجيات التطبيقات | IG2, IG3 |
-| 17 | إدارة الاستجابة للحوادث | IG2, IG3 |
-| 18 | اختبارات الاختراق | IG3 |
+## ما في المستودع
 
-### هيكل المستودع | Repository Structure
+| الملف | ما فيه |
+|---|---|
+| [الضابط الأول](control-01.md) | جرد أصول المؤسسة: لماذا هو الأول، وخطواته، وما تقيسه |
+| [الضابط الثالث](control-03.md) | حماية البيانات: الجرد والتصنيف والحماية، وما تفعله إذا تسربت |
+| [مجموعات التطبيق](docs/implementation-groups.md) | الفرق بين IG1 وIG2 وIG3، وكيف تختار وتنتقل |
+| [المسرد](glossary.md) | 45 مصطلحا بالعربية والإنجليزية ومعانيها |
 
-```
-arabic-cis-controls/
-├── README.md
-├── docs/
-│   ├── introduction.md              # مقدمة عامة
-│   ├── implementation-groups.md     # مجموعات التطبيق
-│   ├── arab-world-context.md       # السياق في الوطن العربي
-│   └── glossary.md                 # مسرد المصطلحات
-├── controls/
-│   ├── control-01.md               # الضابط الأول
-│   ├── control-02.md               # الضابط الثاني
-│   └── ...                        # باقي الضوابط
-├── implementation-guides/
-│   ├── ig1-guide.md                # دليل المجموعة الأولى
-│   ├── ig2-guide.md                # دليل المجموعة الثانية
-│   ├── ig3-guide.md                # دليل المجموعة الثالثة
-│   └── sector-specific/            # أدلة قطاعية
-├── templates/
-│   ├── assessment-templates/       # قوالب التقييم
-│   ├── policy-templates/          # قوالب السياسات
-│   └── checklists/                # قوائم المراجعة
-├── frameworks/
-│   ├── kuwait-mapping.md          # ربط مع الاستراتيجية الكويتية
-│   ├── uae-mapping.md             # ربط مع ضوابط الإمارات
-│   ├── saudi-mapping.md           # ربط مع ضوابط السعودية
-│   └── banking-sector.md          # القطاع المصرفي
-├── resources/
-│   ├── tools.md                   # أدوات مساعدة
-│   ├── references.md              # مراجع إضافية
-│   └── training-materials.md      # مواد تدريبية
-└── examples/
-    ├── small-organization.md      # مثال منظمة صغيرة
-    ├── medium-enterprise.md       # مثال مؤسسة متوسطة
-    └── large-corporation.md       # مثال شركة كبيرة
-```
+ابدأ بمجموعات التطبيق لتعرف ما يطلب منك، ثم بالضابط الأول لأن ما بعده يعتمد عليه.
 
-### مجموعات التطبيق | Implementation Groups
+## الضوابط الثمانية عشر
 
-#### المجموعة الأولى IG1 - الوقاية السيبرانية الأساسية
-- **الهدف**: الحماية من الهجمات الشائعة غير المستهدفة
-- **المؤسسات المستهدفة**: الشركات الصغيرة والمتوسطة
-- **عدد الضوابط**: 56 إجراء وقائي عبر 15 ضابط
+| الرقم | الضابط | اسمه الرسمي |
+|---|---|---|
+| 1 | جرد أصول المؤسسة ومراقبتها | Inventory and Control of Enterprise Assets |
+| 2 | جرد الأصول البرمجية ومراقبتها | Inventory and Control of Software Assets |
+| 3 | حماية البيانات | Data Protection |
+| 4 | التهيئة الآمنة للأصول والبرمجيات | Secure Configuration of Enterprise Assets and Software |
+| 5 | إدارة الحسابات | Account Management |
+| 6 | إدارة التحكم في الوصول | Access Control Management |
+| 7 | الإدارة المستمرة للثغرات | Continuous Vulnerability Management |
+| 8 | إدارة سجلات التدقيق | Audit Log Management |
+| 9 | حماية البريد الإلكتروني ومتصفح الويب | Email and Web Browser Protections |
+| 10 | الحماية من البرمجيات الخبيثة | Malware Defenses |
+| 11 | استعادة البيانات | Data Recovery |
+| 12 | إدارة البنية التحتية للشبكة | Network Infrastructure Management |
+| 13 | مراقبة الشبكة والدفاع عنها | Network Monitoring and Defense |
+| 14 | التوعية الأمنية والتدريب على المهارات | Security Awareness and Skills Training |
+| 15 | إدارة مقدمي الخدمات | Service Provider Management |
+| 16 | أمن برمجيات التطبيقات | Application Software Security |
+| 17 | إدارة الاستجابة للحوادث | Incident Response Management |
+| 18 | اختبار الاختراق | Penetration Testing |
 
-#### المجموعة الثانية IG2 - الأمان المعزز  
-- **الهدف**: الدفاع ضد مجموعة أوسع من التهديدات
-- **المؤسسات المستهدفة**: المؤسسات ذات التعقيد التشغيلي المتزايد
-- **عدد الضوابط**: 130 إجراء وقائي عبر 18 ضابط
+المجموعة الأولى 56 إجراء في 15 ضابطا، والثانية 130 إجراء في الضوابط كلها، والثالثة الإجراءات كلها وعددها 153.
 
-#### المجموعة الثالثة IG3 - الدفاع المتقدم
-- **الهدف**: التخفيف من الهجمات المتقدمة والمستمرة
-- **المؤسسات المستهدفة**: المؤسسات عالية المخاطر والبنية التحتية الحيوية
-- **عدد الضوابط**: جميع الـ153 إجراء وقائي
+## للعمل على الضوابط
 
-### الربط مع الأطر الوطنية العربية | Mapping to Arab National Frameworks
+| الأداة | ما تفعله |
+|---|---|
+| [CIS Controls Education Tool](https://siteq8.github.io/cis-edu-tool/) | الإجراءات كلها بالعربية والإنجليزية، ومجموعتك من ثلاثة أسئلة |
+| [CIS Controls Platform](https://siteq8.github.io/cis-controls-platform/) | أدوات مجانية ونصائح لتطبيق كل ضابط |
+| [CIS Kuwait Assessment](https://siteq8.github.io/CIS-Kuwait-Assessment/) | تقييم من 72 سؤالا للجهات الحكومية في الكويت |
+| [CIS Controls Roadmap Tool](https://siteq8.github.io/cis-controls-tool/) | خطة من مراحل لها تواريخ |
 
-هذا المستودع يربط ضوابط CIS مع الأطر الوطنية التالية:
+وللمؤلف [ورقة](https://www.researchgate.net/publication/384449388) عن تطبيق ضوابط CIS في الجهات الحكومية الكويتية.
 
-- **الكويت**: الاستراتيجية الوطنية للأمن السيبراني وإطار البنك المركزي الكويتي
-- **الإمارات**: لائحة ضمان المعلومات (IA) والاستراتيجية الوطنية للأمن السيبراني  
-- **السعودية**: الضوابط الأساسية للأمن السيبراني (ECC) وإطار مؤسسة النقد
-- **قطر**: الاستراتيجية الوطنية للأمن السيبراني (NCSS)
-- **عمان**: سياسات وزارة النقل والاتصالات وتقنية المعلومات
+## الأطر الوطنية
 
-### كيفية الاستخدام | How to Use
+المقابلة بين ضوابط CIS والأطر الوطنية في مشروعين آخرين للمؤلف، هما [Kuwait-NBCC](https://github.com/SiteQ8/Kuwait-NBCC) للضوابط الوطنية الأساسية في الكويت و[NCA ECC Crosswalk](https://github.com/SiteQ8/NCA-ECC-Crosswalk) للضوابط الأساسية للأمن السيبراني في السعودية.
 
-1. **ابدأ بالمقدمة**: اقرأ [docs/introduction.md](docs/introduction.md)
-2. **حدد مجموعة التطبيق**: راجع [docs/implementation-groups.md](docs/implementation-groups.md)
-3. **اختر الضوابط المناسبة**: من مجلد [controls/](controls/)
-4. **استخدم القوالب**: من مجلد [templates/](templates/)
-5. **راجع الأمثلة العملية**: من مجلد [examples/](examples/)
+## المساهمة
 
-### المساهمة | Contributing
+أكثر ما ينفع تصحيح كلمة في المسرد أو خطوة في الشرح لم تنجح عندك، فافتح Issue واذكر الموضع والسبب.
 
-نرحب بالمساهمات من المجتمع العربي لتحسين هذا المستودع:
+</div>
 
-- ترجمة وتحسين المحتوى الموجود
-- إضافة أمثلة عملية من البيئة العربية
-- تطوير قوالب وأدوات جديدة
-- ربط مع أطر وطنية إضافية
+## In English
 
-### الترخيص | License
+Arabic explanations of two of the CIS Controls v8.1 and of the implementation groups, with a glossary of 45 terms in Arabic and English. The full official translation is the [Arabic worksheet](https://www.cisecurity.org/insights/white-papers/cis-controls-v8-1-2-worksheet-arabic) that CIS publishes, made by Ali AlEnezi with its support. All 153 safeguards are listed in both languages in the [CIS Controls Education Tool](https://siteq8.github.io/cis-edu-tool/).
 
-هذا المشروع مرخص تحت [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+<!-- about -->
+## The author and the book
 
-### التواصل | Contact
+<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-للاستفسارات والمساهمات، يرجى فتح قضية (Issue) جديدة أو التواصل عبر البريد الإلكتروني.
+Arabic CIS Controls is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
----
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a better Arabic word turns up for a term, it is changed here and in the Arabic reference together, so that readers meet the same word in both. It adds:
 
-**ملاحظة**: هذا المستودع مستقل وغير رسمي من مركز أمان الإنترنت (CIS). الهدف هو تسهيل تطبيق ضوابط CIS في البيئة العربية.
+- The steps of a device inventory, from the first scan to the regular review (chapter 5, Principles of Security Engineering and Risk)
+- The steps of protecting data, and what an organization does when it leaks (chapter 10, Data Protection and Privacy Engineering)
+- The Arabic for the terms of the controls, for teams that write in both languages (chapter 21, People, Culture and Workforce)
 
-*Note: This repository is independent and not officially affiliated with the Center for Internet Security (CIS). The goal is to facilitate the implementation of CIS Controls in Arabic environments.*
+<br clear="both">
+
+<div dir="rtl">
+
+## عن الأداة والكتاب
+
+<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+
+شرح بالعربية لضابطين من ضوابط CIS ولمجموعات التطبيق الثلاث، ومعه مسرد من 45 مصطلحا، لمن يطبق الضوابط في مؤسسة تعمل بالعربية.
+
+أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+
+تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+
+إذا ظهر أن كلمة أصح من كلمة في المسرد عدلت هنا وفي الكتاب معا، فيقرأ القارئ الكلمة نفسها في الموضعين.
+
+- المقابل العربي لمصطلحات الضوابط بكلمات يفهمها القارئ من أول مرة (الفصل 1، مدخل إلى أمن المعلومات)
+- خطوات جرد الأجهزة، من الفحص الأول إلى المراجعة الدورية (الفصل 3، إدارة المخاطر)
+- خطوات حماية البيانات، وما تفعله المؤسسة إذا تسربت (الفصل 11، أمن البيانات والخصوصية)
+
+<br clear="both">
+
+</div>
+<!-- /about -->
+
+## License
+
+The text is under the [MIT License](LICENSE). The CIS Controls belong to the Center for Internet Security. This project is independent and is not affiliated with CIS or endorsed by it.
