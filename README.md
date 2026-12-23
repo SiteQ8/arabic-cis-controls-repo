@@ -1,21 +1,24 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="about/logo-dark.svg">
-    <img src="about/logo.svg" height="84" alt="Arabic CIS Controls">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="about/mark.svg" width="36" height="36" alt="" align="center"> ضوابط CIS بالعربية
 
-# ضوابط CIS بالعربية
+<!-- film -->
+![Ten seconds of the dictionary of the CIS Controls: Allowlist is typed and the green ribbon comes down at the Arabic word, then an Arabic word is typed and it comes down at Firewall](about/flow-en.gif)
+
+Two of the CIS Controls explained in Arabic, and a dictionary where a term in either language finds the other.
+
+**[How it works](https://github.3li.info/arabic-cis-controls-repo/en/)** | [بالعربية](#ما-في-المستودع)
+<!-- /film -->
 
 <div dir="rtl">
 
-شرح بالعربية لضابطين من ضوابط مركز أمن الإنترنت (CIS) ولمجموعات التطبيق الثلاث، ومعه مسرد من 45 مصطلحا، لمن يطبق الضوابط في مؤسسة تعمل بالعربية.
-
-وليس في المستودع ترجمة للضوابط كلها، فالترجمة الرسمية هي [ورقة عمل ضوابط CIS بالعربية](https://www.cisecurity.org/insights/white-papers/cis-controls-v8-1-2-worksheet-arabic) التي ينشرها المركز، وقد أعدها علي العنزي بدعم منه.
-
 ## ما في المستودع
+
+<!-- film-ar -->
+![عشر ثوان من معجم ضوابط CIS، تكتب Allowlist فينزل الشريط الأخضر عند قائمة السماح، ثم تكتب جدار فينزل عند Firewall](about/flow.gif)
+
+ضابطان من ضوابط CIS مشروحان بالعربية، ومعجم تكتب فيه المصطلح بأي اللغتين فتجد مقابله.
+
+**[شرحها](https://github.3li.info/arabic-cis-controls-repo/)**
+<!-- /film-ar -->
 
 | الملف | ما فيه |
 |---|---|
@@ -25,6 +28,8 @@
 | [المسرد](glossary.md) | 45 مصطلحا بالعربية والإنجليزية ومعانيها |
 
 ابدأ بمجموعات التطبيق لتعرف ما يطلب منك، ثم بالضابط الأول لأن ما بعده يعتمد عليه.
+
+وليس في المستودع ترجمة للضوابط كلها، فالترجمة الرسمية هي [ورقة عمل ضوابط CIS بالعربية](https://www.cisecurity.org/insights/white-papers/cis-controls-v8-1-2-worksheet-arabic) التي ينشرها مركز أمن الإنترنت (CIS)، وقد أعدها علي العنزي بدعم منه.
 
 ## الضوابط الثمانية عشر
 
@@ -74,40 +79,28 @@
 
 ## In English
 
-Arabic explanations of two of the CIS Controls v8.1 and of the implementation groups, with a glossary of 45 terms in Arabic and English. The full official translation is the [Arabic worksheet](https://www.cisecurity.org/insights/white-papers/cis-controls-v8-1-2-worksheet-arabic) that CIS publishes, made by Ali AlEnezi with its support. All 153 safeguards are listed in both languages in the [CIS Controls Education Tool](https://siteq8.github.io/cis-edu-tool/).
+The explanations are of the CIS Controls v8.1 and of the implementation groups, and the glossary has 45 terms with their meaning in Arabic. The full official translation is the [Arabic worksheet](https://www.cisecurity.org/insights/white-papers/cis-controls-v8-1-2-worksheet-arabic) that CIS publishes, made by Ali AlEnezi with its support. All 153 safeguards are listed in both languages in the [CIS Controls Education Tool](https://siteq8.github.io/cis-edu-tool/).
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-Arabic CIS Controls is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+My textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), takes the steps of a device inventory into chapter 5, the steps of protecting data into chapter 10, and these Arabic terms into chapter 21, for teams that write in both languages.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a better Arabic word turns up for a term, it is changed here and in the Arabic reference together, so that readers meet the same word in both. It adds:
-
-- The steps of a device inventory, from the first scan to the regular review (chapter 5, Principles of Security Engineering and Risk)
-- The steps of protecting data, and what an organization does when it leaks (chapter 10, Data Protection and Privacy Engineering)
-- The Arabic for the terms of the controls, for teams that write in both languages (chapter 21, People, Culture and Workforce)
+Arabic CIS Controls is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## في كتابي
 
-<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-شرح بالعربية لضابطين من ضوابط CIS ولمجموعات التطبيق الثلاث، مع مسرد من 45 مصطلحا، لمن يطبق الضوابط في مؤسسة تعمل بالعربية.
+تجد كلمات هذا المعجم في الفصل الأول من كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/)، وخطوات جرد الأجهزة في الفصل الثالث، وخطوات حماية البيانات في الفصل الحادي عشر.
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
-
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
-
-حين يظهر لمصطلح مقابل عربي أصح يعدل المسرد والكتاب معا، فيقرأ القارئ الكلمة نفسها في الموضعين.
-
-- المقابل العربي لمصطلحات الضوابط بكلمات يفهمها القارئ من أول مرة (الفصل 1، مدخل إلى أمن المعلومات)
-- خطوات جرد الأجهزة، من الفحص الأول إلى المراجعة الدورية (الفصل 3، إدارة المخاطر)
-- خطوات حماية البيانات، وما تفعله المؤسسة إذا تسربت (الفصل 11، أمن البيانات والخصوصية)
+ضوابط CIS بالعربية من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 
